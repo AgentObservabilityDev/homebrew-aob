@@ -1,0 +1,43 @@
+name: Bug report
+description: Something in aob does not work as it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run `aob setup`
+        2. ...
+  - type: input
+    id: version
+    attributes:
+      label: aob version
+      description: The output of `aob --version`.
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: macOS 15.2, Ubuntu 24.04, Windows 11
+    validations:
+      required: true
+  - type: input
+    id: agents
+    attributes:
+      label: Agents in use
+      placeholder: Claude Code, Codex
+  - type: textarea
+    id: logs
+    attributes:
+      label: Output or logs
+      description: Paste any error output, for example from `aob status`. Remove anything private first.
+      render: text

@@ -1,0 +1,17 @@
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: Search the existing ideas first, and upvote one if it already covers yours.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like aob to help with?
+      description: The question you want answered or the problem you hit.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How you picture it working, if you have something in mind.
