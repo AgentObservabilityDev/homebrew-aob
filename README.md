@@ -14,6 +14,6 @@ source code is not public.
 
 ## Feedback
 
-- **Request a feature:** start an idea in [Discussions › Ideas](https://github.com/AgentObservabilityDev/aob/discussions/categories/ideas),
+- **Request a feature:** start an idea in [Discussions › Ideas](https://github.com/AgentObservabilityDev/homebrew-aob/discussions/categories/ideas),
   or upvote one that is already there.
-- **Report a bug:** open an [issue](https://github.com/AgentObservabilityDev/aob/issues/new?template=bug_report.yml).
+- **Report a bug:** open an [issue](https://github.com/AgentObservabilityDev/homebrew-aob/issues/new?template=bug_report.yml).
