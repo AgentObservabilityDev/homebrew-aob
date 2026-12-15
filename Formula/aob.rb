@@ -1,25 +1,25 @@
 class Aob < Formula
   desc "aob: the front door (sets up, checks, restarts, updates and removes aob) and every program it installs"
   homepage "https://aob.sh"
-  version "0.1.0"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.1.0/aob-aarch64-apple-darwin.tar.xz"
-      sha256 "bcb91839e0f953b8487f4839e2d1b5e8626bcd5012c7ef54c56e8a95532c3c11"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.0/aob-aarch64-apple-darwin.tar.xz"
+      sha256 "613cb6d14728978f871ef83fd42c121db780e6bfa7bef5965ab1d11d86b22076"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.1.0/aob-x86_64-apple-darwin.tar.xz"
-      sha256 "b4ff38d55e3f0c53094bcbf5effc238ae6a806dcbd70b0db20b1a491b47e776e"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.0/aob-x86_64-apple-darwin.tar.xz"
+      sha256 "c7b021f41b3a29c8928fb20bd76449677e56e1ed4d45911537765b22b5499e74"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.1.0/aob-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "8b741c99613080d3255704f2a5da49134d83e0b6f2f9f8cc08eb285e0a3d510d"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.0/aob-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "60d6173fd428c03e44da2c6f1f30298978a40684ec895bf819ec32ba6ff31b08"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.1.0/aob-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "7cbec3159664b2c018ca3a27ff649cb9a06cbab177afa3d8159a9638dd760ac3"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.0/aob-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "04763bb649a5d6ac07f6543ae0b08b0ea6d244dbf1da6a0b9a6114e2543ae53f"
     end
   end
 
