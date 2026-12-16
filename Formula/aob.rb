@@ -1,25 +1,25 @@
 class Aob < Formula
   desc "aob: the front door (sets up, checks, restarts, updates and removes aob) and every program it installs"
   homepage "https://aob.sh"
-  version "0.2.1"
+  version "0.2.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.1/aob-aarch64-apple-darwin.tar.xz"
-      sha256 "9d2e175193f24fc9502bfb4389b28d87452c7cd8e0a048b25b528195f42a5c18"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.2/aob-aarch64-apple-darwin.tar.xz"
+      sha256 "62e4e1fef0817d9527996455a4dedcbc72605132c0c273f72d09f583c615843c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.1/aob-x86_64-apple-darwin.tar.xz"
-      sha256 "17c64961c1d6b03273dfe93d06ead55fe5f13c16cb58c6bdd4b5926914918244"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.2/aob-x86_64-apple-darwin.tar.xz"
+      sha256 "c738eacd33daa55eebe9e7b4f176edcfeea6274c78102ae9d0304a70c6d6eb9a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.1/aob-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5c1a4dfe1d5bbfe6d666cbf7f3b7e61b293552c5633f108fb2dfc50dcc6a69a1"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.2/aob-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "aaeb2c91656125282f1675b671d801ae9ca7aacd132570feb57238ecc0572c4a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.1/aob-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e57fe50f0fcd6538ced94e442fdd3ab84faaf4c226c80286d2ae04ff7b87320e"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.2/aob-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "78fae6c1900800fae8d7057b50b42960b75dd34cbaab43902e1632e22b41b2e4"
     end
   end
 
