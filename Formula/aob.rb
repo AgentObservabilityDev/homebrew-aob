@@ -1,25 +1,25 @@
 class Aob < Formula
   desc "aob: the front door (sets up, checks, restarts, updates and removes aob) and every program it installs"
   homepage "https://aob.sh"
-  version "0.2.2"
+  version "0.2.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.2/aob-aarch64-apple-darwin.tar.xz"
-      sha256 "62e4e1fef0817d9527996455a4dedcbc72605132c0c273f72d09f583c615843c"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.3/aob-aarch64-apple-darwin.tar.xz"
+      sha256 "9cdfb6dada5d111e53c16ecfeeb34c082467a03e94aec94478bf8487a140d60e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.2/aob-x86_64-apple-darwin.tar.xz"
-      sha256 "c738eacd33daa55eebe9e7b4f176edcfeea6274c78102ae9d0304a70c6d6eb9a"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.3/aob-x86_64-apple-darwin.tar.xz"
+      sha256 "6bbe5f6773547cc0c906eae313a541d0914d1474c4486b9f53d478d09658272a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.2/aob-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "aaeb2c91656125282f1675b671d801ae9ca7aacd132570feb57238ecc0572c4a"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.3/aob-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "3aae576ea7af4398a5d11d7fef7a32c25b09e895c144ea470a71178847566394"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.2/aob-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "78fae6c1900800fae8d7057b50b42960b75dd34cbaab43902e1632e22b41b2e4"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.3/aob-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "32dcbeb75814a829e850b4a5204147231356b3f162a6e2151b290cffb7b5e2fc"
     end
   end
 
