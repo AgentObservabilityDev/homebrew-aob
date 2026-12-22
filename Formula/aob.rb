@@ -1,25 +1,25 @@
 class Aob < Formula
   desc "aob: the front door (sets up, checks, restarts, updates and removes aob) and every program it installs"
   homepage "https://aob.sh"
-  version "0.2.6"
+  version "0.2.7"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.6/aob-aarch64-apple-darwin.tar.xz"
-      sha256 "e96e04bd88e77898dd3d7c7ffec80667e4bf2be151fcd75f9de6c26984f8fcee"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.7/aob-aarch64-apple-darwin.tar.xz"
+      sha256 "e5271828bd3b47814d4529780a771494888fbfd387d2b9724f904abf10303ca9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.6/aob-x86_64-apple-darwin.tar.xz"
-      sha256 "d2c773da57ab21e0e1495c2dd550fef89304bdafae982da75c05de4cf14dc710"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.7/aob-x86_64-apple-darwin.tar.xz"
+      sha256 "ca78b0ed57d3b5bf1dc36a6f7eb142d951e131592331a3b8925bb64a4439aa38"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.6/aob-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "d255bd93a26e1eefe8f69c1e7320642509992888df4778c0260596172b54548f"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.7/aob-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "9390f2712c3206bd12a989c7afe67eaf7befd30b0526c4e70e9b2526e67ebfaf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.6/aob-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "63a8f262d45f3e090d70b4627c14a91f2821eb700f63d9197fc265b7af46b42e"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.7/aob-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "db6bb7f9b62308941ec19c960aa1489de84e1fbb2bb9a82ed6f5e7b9b7b38651"
     end
   end
 
