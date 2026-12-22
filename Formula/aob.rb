@@ -1,25 +1,25 @@
 class Aob < Formula
   desc "aob: the front door (sets up, checks, restarts, updates and removes aob) and every program it installs"
   homepage "https://aob.sh"
-  version "0.2.7"
+  version "0.2.8"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.7/aob-aarch64-apple-darwin.tar.xz"
-      sha256 "e5271828bd3b47814d4529780a771494888fbfd387d2b9724f904abf10303ca9"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.8/aob-aarch64-apple-darwin.tar.xz"
+      sha256 "f8648292765326db15ea122f098d6ead7df5aa24255878218db26efd5c287567"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.7/aob-x86_64-apple-darwin.tar.xz"
-      sha256 "ca78b0ed57d3b5bf1dc36a6f7eb142d951e131592331a3b8925bb64a4439aa38"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.8/aob-x86_64-apple-darwin.tar.xz"
+      sha256 "9734f37200f081530375b6f6772a488d6db0112e6b18b938bceb6b06e69934a2"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.7/aob-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "9390f2712c3206bd12a989c7afe67eaf7befd30b0526c4e70e9b2526e67ebfaf"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.8/aob-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "92e8e317cc2706fb2abc3d3714cc397409449874bb47833008a4ee49d48f63de"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.7/aob-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "db6bb7f9b62308941ec19c960aa1489de84e1fbb2bb9a82ed6f5e7b9b7b38651"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.8/aob-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "1ec523b586c18226b4b39258930ac950259a2843a28468a85c85c45ea088d6e8"
     end
   end
 
