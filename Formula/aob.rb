@@ -1,25 +1,25 @@
 class Aob < Formula
   desc "aob: the front door (sets up, checks, restarts, updates and removes aob) and every program it installs"
   homepage "https://aob.sh"
-  version "0.2.10"
+  version "0.2.11"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.10/aob-aarch64-apple-darwin.tar.xz"
-      sha256 "1da46f99b051afd9580d3503f387372022063c2c0c3a9ef4fba8a664d29d22f6"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.11/aob-aarch64-apple-darwin.tar.xz"
+      sha256 "3861e6478fcd703285b04375d9a40b7599abc51bcb45311449b252b831f4ad83"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.10/aob-x86_64-apple-darwin.tar.xz"
-      sha256 "3c3be14cc525361cd762a9e6f9dff3ee3243e6c22b091cf557b5d28f8aeb46ba"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.11/aob-x86_64-apple-darwin.tar.xz"
+      sha256 "6e2db28e599f1661402da8122a424a275ed88a38baa7b676a9ffa49c5693f697"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.10/aob-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "f5865fe6b6e1b482c3fa3461dd74fcce894e757ec333b95182063945cd0c629d"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.11/aob-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "6908abd07e5a86e3ea34a017bd6676aeb649a40bb762720b50347ca26ed024d5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.10/aob-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c06774ce4d3056f92edc1a7be81a265feaf0b7276dc7305c978a32766da87cc8"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.11/aob-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c7739abaf4e061efdd0665d9f15652f551e4732aafddd45f3f67c18be916aaaa"
     end
   end
 
