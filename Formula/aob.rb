@@ -1,25 +1,25 @@
 class Aob < Formula
   desc "aob: the front door (sets up, checks, restarts, updates and removes aob) and every program it installs"
   homepage "https://aob.sh"
-  version "0.2.9"
+  version "0.2.10"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.9/aob-aarch64-apple-darwin.tar.xz"
-      sha256 "6c50cfe3cbb88c33836845d0cc6b73ec567b1195cdb3d832698e402d0d9e9fed"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.10/aob-aarch64-apple-darwin.tar.xz"
+      sha256 "1da46f99b051afd9580d3503f387372022063c2c0c3a9ef4fba8a664d29d22f6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.9/aob-x86_64-apple-darwin.tar.xz"
-      sha256 "642451bb7d6512cf45a1542d9dd357e6a89036a96e58d42183b519b95aca1ae5"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.10/aob-x86_64-apple-darwin.tar.xz"
+      sha256 "3c3be14cc525361cd762a9e6f9dff3ee3243e6c22b091cf557b5d28f8aeb46ba"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.9/aob-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "91a9c347c893db08334a41e7605c8f86ff6916668c263b1908a5194f3dbabb07"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.10/aob-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "f5865fe6b6e1b482c3fa3461dd74fcce894e757ec333b95182063945cd0c629d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.9/aob-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a9182f2ed8fd770be9e74fbf96ef3fa6b455a7c95de64078ad08fdb81bb7c1df"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.10/aob-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c06774ce4d3056f92edc1a7be81a265feaf0b7276dc7305c978a32766da87cc8"
     end
   end
 
