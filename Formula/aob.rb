@@ -1,25 +1,25 @@
 class Aob < Formula
   desc "aob: the front door (sets up, checks, restarts, updates and removes aob) and every program it installs"
   homepage "https://aob.sh"
-  version "0.2.11"
+  version "0.2.12"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.11/aob-aarch64-apple-darwin.tar.xz"
-      sha256 "3861e6478fcd703285b04375d9a40b7599abc51bcb45311449b252b831f4ad83"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.12/aob-aarch64-apple-darwin.tar.xz"
+      sha256 "1571f4d6608984bfca6649d5a18f0895e725b82f4deac4f986d38a7ee53df72b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.11/aob-x86_64-apple-darwin.tar.xz"
-      sha256 "6e2db28e599f1661402da8122a424a275ed88a38baa7b676a9ffa49c5693f697"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.12/aob-x86_64-apple-darwin.tar.xz"
+      sha256 "85361df41f2658513847672d9ce4854b5b365adb69f35099a99a1fdc6c69b316"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.11/aob-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "6908abd07e5a86e3ea34a017bd6676aeb649a40bb762720b50347ca26ed024d5"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.12/aob-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "a06c87067750deeb5c5ec661f6c2caad2901bc47f453c5b7a415929cd9be4c77"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.11/aob-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c7739abaf4e061efdd0665d9f15652f551e4732aafddd45f3f67c18be916aaaa"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.12/aob-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "0aaf80cca652bc0c8c6d0c485a118fe2eaad26ed7ac1e5908611cb9eb8725f01"
     end
   end
 
