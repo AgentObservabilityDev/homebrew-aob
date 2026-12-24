@@ -1,25 +1,25 @@
 class Aob < Formula
   desc "aob: the front door (sets up, checks, restarts, updates and removes aob) and every program it installs"
   homepage "https://aob.sh"
-  version "0.2.12"
+  version "0.2.13"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.12/aob-aarch64-apple-darwin.tar.xz"
-      sha256 "1571f4d6608984bfca6649d5a18f0895e725b82f4deac4f986d38a7ee53df72b"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.13/aob-aarch64-apple-darwin.tar.xz"
+      sha256 "aced591c3c6f386e427548456b28a6a1749667e4623404aaff50b04705b80c46"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.12/aob-x86_64-apple-darwin.tar.xz"
-      sha256 "85361df41f2658513847672d9ce4854b5b365adb69f35099a99a1fdc6c69b316"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.13/aob-x86_64-apple-darwin.tar.xz"
+      sha256 "e76a139e18f4172d88ce2b4b9954ee7a99422a6cb29ad281d60b4d4531b5eba5"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.12/aob-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a06c87067750deeb5c5ec661f6c2caad2901bc47f453c5b7a415929cd9be4c77"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.13/aob-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "a97f59407e9590494c25740125b47d3ecaba21a3a9acd21dc1c18d77a51cbaec"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.12/aob-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0aaf80cca652bc0c8c6d0c485a118fe2eaad26ed7ac1e5908611cb9eb8725f01"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.13/aob-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "38ade731b0f9640489f5eba5bd9b18ee671c23479a2ba4fd3cec1f8befaeb0f2"
     end
   end
 
