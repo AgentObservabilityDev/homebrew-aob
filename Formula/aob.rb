@@ -1,25 +1,25 @@
 class Aob < Formula
   desc "aob: the front door (sets up, checks, restarts, updates and removes aob) and every program it installs"
   homepage "https://aob.sh"
-  version "0.2.13"
+  version "0.2.14"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.13/aob-aarch64-apple-darwin.tar.xz"
-      sha256 "aced591c3c6f386e427548456b28a6a1749667e4623404aaff50b04705b80c46"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.14/aob-aarch64-apple-darwin.tar.xz"
+      sha256 "c98ec2f17d6a6ec42c3b815921fddf8c6d378131ad74b271fe303347cecb68d3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.13/aob-x86_64-apple-darwin.tar.xz"
-      sha256 "e76a139e18f4172d88ce2b4b9954ee7a99422a6cb29ad281d60b4d4531b5eba5"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.14/aob-x86_64-apple-darwin.tar.xz"
+      sha256 "feab521f4ea1bca837271e0ff49c368aa419ef7d3d841216bc79f4adffa19879"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.13/aob-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a97f59407e9590494c25740125b47d3ecaba21a3a9acd21dc1c18d77a51cbaec"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.14/aob-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "42a9291877c01d425b96bbeefa1b80b28340d4e772f537265176507bdf7403c4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.13/aob-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "38ade731b0f9640489f5eba5bd9b18ee671c23479a2ba4fd3cec1f8befaeb0f2"
+      url "https://github.com/AgentObservabilityDev/homebrew-aob/releases/download/v0.2.14/aob-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a321ef8a513603bbda039c687db8546447a3b5df82c0bb9a6f7b7e58d7372e9e"
     end
   end
 
